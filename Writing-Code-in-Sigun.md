@@ -4,6 +4,7 @@
 3. <a href="#print">Print an Output</a>
 4. <a href="#assign">Assignment Operator</a>
 5. <a href="#arith">Arithmetic Operations</a>
+6. <a href="#list">List</a>
 
 <a name='start'/>
 
@@ -72,4 +73,43 @@ or
 ```
 b != 30;
 b eşit değil 30;
+```
+<a name='list'/>
+
+## List
+
+For lists, we used the name "liste". Our lists are able to store more than one type of data and it is dynamic just like python list. This way we are hoping to create a list more like a basket where every type can enter, pop, and be used in different variations of an algorithm. To create a list in the Sigun Programming Language, the keyword "liste" must be written and between the parentheses, the items of that list should be listed as below:
+```
+filmler = liste ("Soul", "Sindirella", "Mulan", "Mega Zeka", "Rapunzel", "Moana", "Zootopia", "Arabalar");
+```
+If the user would like to create an empty list, it would be enough to just leaving the area between parentheses empty as follows:
+```
+deneme = liste ();
+```
+Adding new items to lists, deleting elements, specifically reaching an element, reaching the length of the list, updating the list, and emptying the list are all functionalities that could be used in Sigun Programming Language.
+
+First of all, to add an item into the liste users need to write a command that has a structure like "... listesine ... ekle". In the blank spaces, the user should write the name of the list they want to add an item and in the second blank, they need to write the element they would like to add just like in the example below:
+```
+*** Adding an element to the list ***
+x = "Frozen";
+filmler listesine x ekle;
+```
+
+When the user wants to delete a specific item in the list, they need to use the keyword "sil" just like in the example.
+```
+*** Removing an item and getting the number of the item in the list ***
+silinecek = "Arabalar";
+siraNo = filmler listesindeki silinecek elemanının sırası;
+filmler listesindeki siraNo. elemanı sil;
+```
+To get the length of a previously created list, use the expression "... listesinin uzunluğu" In the blank area in this statement, write the name of the list whose length is to be received.
+```
+*** Displaying the length of the list ***
+yaz(filmler listesinin uzunluğu);
+```
+To entirely clear a previously created and edited list, simply type "temizle" as seen in the example below.
+```
+*** Clear the list ***
+filmler listesini temizle;
+yaz(filmler);
 ```
