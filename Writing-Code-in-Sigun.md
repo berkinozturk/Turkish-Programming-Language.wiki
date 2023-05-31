@@ -10,6 +10,10 @@
 9. <a href="#for">For Statement</a>
 10. <a href="#foreach">For Each Statement</a>
 11. <a href="#func">Functions</a>
+12. <a href="#break">Break and Continue</a>
+13. <a href="#read">Reading String and Integer From The User</a>
+14. <a href="#random">Giving Random Variables</a>
+15. <a href="#boolean">Boolean Expressions</a>
 
 <a name='start'/>
 
@@ -228,4 +232,104 @@ a ile karesini_bul işi {
 };
 kare = çağır 4 ile karesini_bul;
 yaz(kare);
+```
+
+<a name='break'/>
+
+## Break and Continue
+
+The "kır" statement is used to stop loops (for, while) statements, in other words, "kır" keyword means break in Sigun Programming Language. The "kır" statement within a loop terminates the loop completely when a certain condition is met and exits the loop. Thus, the rest of the loop is skipped and the program continues after the loop. The "kır" statement is useful for quickly ending a loop or performing a search in a loop when it meets a certain condition. 
+
+The "atla" statement which means continue in Sigun, is used to stop the loop at the current iteration and continue to other conditions of the loop. When the "atla" statement satisfies a certain condition, it skips the current iteration and moves on to the next iteration of the loop.  The expression "atla" is useful when omitting a certain condition or neglecting some condition.
+```
+g değişkeni 20 ile 40 arasında 5 artarken {
+    eğer (g==20) ise {
+        yaz("irem");
+        atla;
+    }
+    ya da (g == 25) ise {
+        yaz(g);
+        kır;
+    }
+    ya da (g == 30) ise {
+        yaz(g);
+        yaz("kirilmadi");
+    };
+    };
+```
+<a name='read'/>
+
+## Reading String and Integer From The User
+
+The system in Sigun Programming Language is capable of collecting a string or an integer from the user. To get a string, use the "kelimeyi oku" phrase, whereas to get an integer, use the "sayıyı oku" term. For example: 
+```
+yaz("Lütfen bir kelime veriniz, sizin için onu yazdıracağım: ");
+yaz(kelimeyi oku);
+
+yaz("Lütfen bir sayı veriniz, sizin için onu yazdıracağım: ");
+yaz(sayıyı oku)
+```
+
+At the same time, users can assign the words or numbers they provided to variables and then utilise these variables in various operations as follows:
+```
+yaz("Kelime giriniz: ");
+kelime = kelimeyi oku;
+yaz(kelime);
+
+yaz("Sayı değeri giriniz: ");
+sayı = sayıyı oku;
+yaz("Şimdi sayınız yazdırılacak");
+yaz(sayı);
+yaz(10+sayı);
+```
+<a name='random'/>
+
+## Giving Random Variables
+
+The language Sigun incorporates a random function called "rastgele" that serves two purposes. The first use of the random function involves generating a random integer from a specified range. This is achieved by providing two numerical arguments within the parentheses, separated by a comma. 
+
+```
+sifre = rastgele(2,10);
+yaz("Şifre 2 ile 10 arasında bir sayı. Tahmin et: ");
+tahmin = sayıyı oku;
+eğer(tahmin == sifre) ise {
+yaz("Doğru tahmin!");
+}
+değil ise {
+yaz("Yanlış tahmin :(");
+};
+```
+In the second usage of the random function, the function takes a list as input and returns a random object from that list. This random element from the list gets assigned to the variable.
+
+```
+list = liste(1,2,3,4, "aaa", "bbb", "ccc");
+int = rastgele(list);
+yaz(int);
+```
+<a name='boolean'/>
+
+## Boolean Expression
+
+A variable in the Sigun Programming Language should be specified as "doğru" if it is true, and "yanlış" if it is false, as mentioned above in the Assignment Operator. Following that, these variables may be utilised in expressions like if-else or for.
+```
+a=doğru;
+c=doğru;
+yaz(a);
+eğer (a eşit doğru) ise{
+    yaz("a doğru");
+};
+
+eğer(a == yanlış) ise{
+     yaz("a yanlış");
+};
+eğer(a == c) ise{
+    yaz("a'c 'ye eşittir");
+};
+
+b=yanlış;
+yaz(b);
+eğer (b == doğru) ise{
+    yaz("b yanlış, not b doğru ");
+};
+
 ```
