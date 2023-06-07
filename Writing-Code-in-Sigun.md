@@ -44,7 +44,7 @@ A NOTE ***
 In the Sigun programming language, the term "yaz" is used to print an expression, which means the word _print_ in other programming languages that have English syntax. The expression to be printed is provided in parentheses after the "yaz" expression. The sentence is completed with a semicolon once all relevant phrases have been appropriately typed.
 
 ```
- yaz("Merhaba Dünya!");
+ yaz("Hello World!");
 ```
 
 <a name='assign'/>
@@ -61,7 +61,7 @@ a = "5";
 ```
 <a name='arith'/>
 
-## Arithmetic Operations 
+## Operations 
 
 The majority of arithmetic operations in programming languages are written in symbols and are largely universal. Because the Sigun language is primarily intended for young people who are unfamiliar with these existing symbols, utilizing words rather than symbols seems much more understandable when learning from scratch.
 
