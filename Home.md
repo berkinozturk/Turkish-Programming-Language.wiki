@@ -1,6 +1,9 @@
 <div align="center">
-  <img width="401" alt="Screenshot 2023-03-30 at 10 44 46" src="https://github.com/berkinozturk/Turkish-Programming-Language/assets/116017474/3d6552d1-aea3-47c9-9d64-3de0888db90a">
+  <img src="https://github.com/berkinozturk/Turkish-Programming-Language/assets/116017474/a23333ab-f3d5-48ea-9ca4-c7d32c3cf943" alt="Unknown" width="600" height="300">
 </div>
+
+
+
 
 1. <a href="#def">What Is Sigun?</a>
 2. <a href="#who">Who Is Sigun For?</a>
