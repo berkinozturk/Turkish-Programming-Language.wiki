@@ -63,26 +63,49 @@ a = "5";
 
 ## Operations 
 
-The majority of arithmetic operations in programming languages are written in symbols and are largely universal. Because the Sigun language is primarily intended for young people who are unfamiliar with these existing symbols, utilizing words rather than symbols seems much more understandable when learning from scratch.
+Most programming language's arithmetic operations are written in symbols, and they are mostly universal. When someone write ``\&\&'', it is known as an ``and'' operation. Since our language is mostly for children that are unaware of these established symbols, using words instead of symbols seemed much more understandable when learning from scratch. However, we did not change some operators since these operators are used in mathematical operations as well and easy to understand. The operators we use while creating the structure of the Turkish programming language are as follows.
 
-* bölümünden kalan → % 
-* veya → || 
-* ve → && 
-* eşit → == 
-* eşit değil → != 
-* doğru/yanlış → boolean(True/False) 
- 
-While "equal" and "not equal" operations have verbal equivalents, they can also have mathematical symbol equivalents. In other words, the following lines are equal to each other.
-
+* Arithmetic Operators:
+The fundamental symbols employed in mathematical operations are known as arithmetic operators. These operators enable mathematical operations to be carried out between user-supplied or preset data.
 ```
-b == 30;
-b eşit 30;
+                +                  //   Addition
+                -                  //   Subtraction
+                *                  //   Multiplication
+                /                  //   Division
+                bölümünden kalan   //   %
+```
+ 
+* Logical Operators:
+Logical comparisons are made using logical operators.
+```
+                veya               //   ||  
+                ve                 //   &&
+                !                  //   Not
+                doğru              //   True
+                yanlış             //   False
+```
+
+* Comparison Operators:
+To compare two variables against one another, comparison operators are utilized. With the help of these operators, condition statements for flow diagrams can be created.
+```
+                <                  //   Less Than
+                <=                 //   Less Than Equal
+                >                  //   Greater Than
+                >=                 //   Greater Than Equal
+                eşit               //   ==
+                eşit değil         //   !=
+```
+While ``equal'' and ``not equal'' operations have verbal equivalents, they can also have mathematical symbol equivalents. Our programming language is suitable for both uses. In other words, the following lines are equal to each other.
+```
+                b == 30;
+                b eşit 30;
 ```
 or
 ```
 b != 30;
 b eşit değil 30;
 ```
+
 <a name='list'/>
 
 ## List
